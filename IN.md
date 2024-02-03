@@ -53,3 +53,14 @@ SELECT pname
 FROM product
 WHERE manufacturer IN ('GizmoWorks', 'Canon');
 ```
+
+We may also want to find all cities in which <U>all</U> of the products manufactured there for a given manufacturer have a price < 100. This can be accomplished by using `NOT IN` with a subquery.
+```
+SELECT company.city
+FROM company
+WHERE company.cname NOT IN (
+    SELECT product.manufacturer
+    FROM product
+    WHERE product.price >= 100
+);
+```
