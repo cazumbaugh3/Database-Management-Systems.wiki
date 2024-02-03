@@ -46,6 +46,8 @@ AND price < 100);
 )
 ```
 
+In the above query, the subquery will return a non-empty set of tuples if any of the prices for a given manufacturer are < $100, and an empty set if that is not true. Therefore, the city will appear in the result set only if the subquery is non-empty.
+
 While this query returns the correct result, it is inefficient because it contains a dependant subquery. This query can be un-nested using joins as follows.
 ```
 SELECT DISTINCT company.city
