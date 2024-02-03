@@ -1,3 +1,6 @@
+* Aggregate Functions
+    * [[COUNT()|COUNT]]
+    * [[SUM()|SUM]]
 * Quantifiers
     * [[EXISTS|EXISTS]]
     * [[IN|IN]]
