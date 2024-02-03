@@ -39,11 +39,11 @@ We can use a correlated subquery using `EXISTS` in the `WHERE` clause to accompl
 SELECT DISTINCT company.city
 FROM company
 WHERE EXISTS (
-SELECT *
-FROM product
-WHERE product.manufacturer = company.cname
-AND price < 100);
-)
+    SELECT *
+    FROM product
+    WHERE product.manufacturer = company.cname
+    AND price < 100
+);
 ```
 
 In the above query, the subquery will return a non-empty set of tuples if any of the prices for a given manufacturer are < $100, and an empty set if that is not true. Therefore, the city will appear in the result set only if the subquery is non-empty.
