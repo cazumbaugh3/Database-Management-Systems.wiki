@@ -65,4 +65,4 @@ WHERE company.cname NOT IN (
 );
 ```
 
-In the above example, the subquery will return all manufacturers which have at least one product with a price >= 100. The query will then check if the company `cname` is not in the list, and return it. That is, none of the products manufacturered by that company have a price >= 100. 
+In the above example, the subquery will return all manufacturers which have at least one product with a price >= 100. The query will then check if the company `cname` is not in the list, and return it. That is, none of the products manufactured by that company have a price >= 100. 
