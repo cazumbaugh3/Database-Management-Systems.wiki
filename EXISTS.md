@@ -8,9 +8,9 @@ The `EXISTS` condition in SQL is used to check whether the result if a correlate
 SELECT column(s)
 FROM table
 WHERE EXISTS (
-SELECT *
-FROM table
-WHERE condition
+    SELECT *
+    FROM table
+    WHERE condition
 );
 ``` 
 
