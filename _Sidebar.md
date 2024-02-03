@@ -1,4 +1,4 @@
-* Aggregate Functions
+* [[Aggregate Functions|Aggregation]]
     * [[COUNT()|COUNT]]
     * [[SUM()|SUM]]
 * Quantifiers
