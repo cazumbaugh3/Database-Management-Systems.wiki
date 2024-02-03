@@ -1,6 +1,12 @@
 # The COUNT() function
 The `COUNT()` function returns the number of rows in the query. Depending on the column passed to the function, `NULL` may be ignored.
 
+## Syntax
+```
+SELECT COUNT(column)
+FROM table;
+```
+
 ## Example
 
 The below query will return the number of rows in the specified table.
