@@ -55,3 +55,15 @@ FROM company
 JOIN product on product.manufacturer = company.cname
 WHERE product.price < 100;
 ```
+
+We may also want to find cities with companies that make **<u>only</u>** products with a price < 100. We can accomplish this by negating `EXISTS` with `NOT EXISTS` as follows.
+```
+SELECT DISTINCT company.cname
+FROM company
+WHERE NOT EXISTS (
+    SELECT *
+    FROM products
+    WHERE products.manufacturer = company.cname
+      AND product.price >= 100
+);
+```
