@@ -54,7 +54,7 @@ FROM product
 WHERE manufacturer IN ('GizmoWorks', 'Canon');
 ```
 
-We may also want to find all cities in which <U>all</U> of the products manufactured there for a given manufacturer have a price < 100. This can be accomplished by using `NOT IN` with a subquery.
+We may also want to find all cities in which **<U>all</U>** of the products manufactured there for a given manufacturer have a price < 100. This can be accomplished by using `NOT IN` with a subquery.
 ```
 SELECT company.city
 FROM company
