@@ -1,3 +1,6 @@
+* Filtering
+    * [[HAVING]]
+    * [[WHERE]]
 * Query forms
     * [[Nested queries|Nested Queries]]
     * [[Witness queries|Witness]]
