@@ -1,7 +1,7 @@
 # EXISTS condition
 
 ## Description
-The `EXISTS` condition in SQL is used to check whether the result if a correlated nested query is empty or not. The result of `EXISTS` is a boolean value, true or false. If the subquery is empty, the result is `EXISTS` will be false, otherwise it will be true.
+The `EXISTS` condition in SQL is used to check whether the result of a correlated nested query is empty or not. The result of `EXISTS` is a boolean value, true or false. If the subquery is empty, the result is `EXISTS` will be false, otherwise it will be true.
 
 ## Syntax
 ```
