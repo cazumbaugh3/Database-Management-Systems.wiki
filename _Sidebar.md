@@ -1,3 +1,5 @@
+* Attribute Types
+    * [[NULL]]
 * Filtering
     * [[HAVING]]
     * [[WHERE]]
@@ -13,7 +15,7 @@
         * [[MIN()|MIN]]
         * [[MAX()|MAX]]
 * Quantifiers
-    * [[EXISTS|EXISTS]]
-    * [[IN|IN]]
-    * [[ANY|ANY]]
-    * [[ALL|ALL]]
+    * [[EXISTS]]
+    * [[IN]]
+    * [[ANY]]
+    * [[ALL]]
