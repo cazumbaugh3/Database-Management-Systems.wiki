@@ -51,3 +51,23 @@ GROUP BY store;
 | ----- | --------- |
 | 2 | 556 |
 | 1 | 248 |
+
+`GROUP BY` can be used to simplify nested queries. Take for example, the below query, which finds the total quantity for all sales over $1 by product.
+```
+SELECT DISTINCT x.product, (
+                            SELECT SUM(y.quantity)
+                            FROM purchase y
+                            WHERE x.product = y.product
+                                  AND price > 1
+                           ) AS TotalSales
+FROM purchase x
+WHERE price > 1;
+```
+
+Not only is this a correlated subquery, it is not clear as to what they query seeks to answer. The same query can be re-written as follows.
+```
+SELECT product, sum(quantity)
+FROM purchase
+WHERE price > 1
+GROUP BY product;
+```
